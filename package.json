@@ -1,0 +1,39 @@
+{
+  "name": "charity-relief-nuxt",
+  "version": "1.0.0",
+  "description": "Hand of Giving - Relief Program Application built with Nuxt.js",
+  "main": "nuxt.config.ts",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "start": "node .output/server/index.mjs"
+  },
+  "keywords": [
+    "charity",
+    "relief",
+    "nuxt",
+    "vue",
+    "application",
+    "form",
+    "humanitarian"
+  ],
+  "author": "Hand of Giving",
+  "license": "MIT",
+  "dependencies": {
+    "@nuxt/ui": "^4.0.0",
+    "@supabase/supabase-js": "^2.57.4",
+    "@vueuse/nuxt": "^13.9.0",
+    "nuxt": "^4.1.2",
+    "vue3-toastify": "^0.2.8"
+  },
+  "devDependencies": {
+    "@nuxt/devtools": "^2.6.5"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  }
+}
